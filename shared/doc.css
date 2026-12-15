@@ -73,3 +73,9 @@ td.c { text-align: center; }
 
 /* placeholder value */
 .tbd { color: var(--soft); }
+
+/* on screen: center pages on a grey background */
+@media screen {
+  body { background: #e9ecef; padding: 24px 0; }
+  .page { margin: 0 auto 24px; background: #fff; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15); }
+}
