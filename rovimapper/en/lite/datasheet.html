@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RoviMapper Lite · Datasheet</title>
+<link rel="stylesheet" href="../_shared/doc.css">
+<link rel="stylesheet" href="../_shared/datasheet.css">
+</head>
+<body>
+
+<!-- page 1 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Datasheet</b><br>RoviMapper Lite · December 2026</div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-text">
+      <div class="kicker">3D SCANNER</div>
+      <h1>RoviMapper Lite</h1>
+      <p class="tagline">Walk the site once. Get a 3D map.</p>
+      <p class="intro">RoviMapper is a portable LiDAR scanner. Carry it as you walk and it builds a 3D map of the space around you. Operate it from a web browser on your phone, tablet or PC. No app to install.</p>
+    </div>
+    <div class="hero-img"><img src="../_assets/device-unit.jpg" alt="RoviMapper unit"></div>
+  </div>
+
+  <div class="flow">
+    <div><b>1</b><h3>Scan</h3><p>Carry the scanner and walk the site.</p></div>
+    <div><b>2</b><h3>Map</h3><p>The 3D map builds on screen in real time as you walk.</p></div>
+    <div><b>3</b><h3>Use</h3><p>View the map, download it, and convert it into a map for robots.</p></div>
+  </div>
+
+  <figure class="shot" style="width:87%;margin-left:auto;margin-right:auto">
+    <img src="../_assets/ui/en/03-mapping-live.jpg" alt="Mapping screen">
+    <figcaption>Mapping screen (tablet). The point cloud on screen is demo data.</figcaption>
+  </figure>
+
+  <h2 class="sec">Key features</h2>
+  <div class="features">
+    <div><h3>Real-time 3D mapping</h3><p>See the point cloud, scanner position and camera image together as you scan.</p></div>
+    <div><h3>Browser control</h3><p>Join the scanner’s Wi-Fi, open its web page and operate it right away. No app to install.</p></div>
+    <div><h3>Clean maps</h3><p>‘Thin walls’ and ‘Remove moving objects’ tidy wall surfaces and erase people who walked past.</p></div>
+    <div><h3>On-site annotation</h3><p>Mark points, lines and polygons on the map while you scan.</p></div>
+    <div><h3>Marker detection</h3><p>Detects AprilTags during a scan and records their positions in the map.</p></div>
+    <div><h3>Localization</h3><p>Loads a saved map and tracks the scanner’s position in it in real time.</p></div>
+  </div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>RoviMapper Lite · 1 / 2</span></div>
+</div>
+
+<!-- page 2 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>RoviMapper Lite</b><br>Datasheet</div>
+  </div>
+
+  <h2 class="sec" style="margin-top:6mm">Outputs</h2>
+  <div class="two">
+    <figure class="shot">
+      <img src="../_assets/ui/en/05-map-view.jpg" alt="Map view screen">
+      <figcaption>Map view: see a saved map in 3D and 2D. (Demo data)</figcaption>
+    </figure>
+    <div class="outputs">
+      <table>
+        <tr><th>3D map</th><td>Point cloud <span class="mono">.pcd</span></td></tr>
+        <tr><th>Raw record</th><td>Sensor recording <span class="mono">.bag</span> (ROS, optional)</td></tr>
+        <tr><th>Robot map</th><td>Robot map folder <span class="mono">.tar</span> (map.yaml · topology · tiles). Built in the order floor → topology → tiles</td></tr>
+        <tr><th>Download</th><td>Save files from the Download screen in the web browser</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h2 class="sec">Specifications</h2>
+  <table class="spec">
+    <tr><th>Model</th><td>RoviMapper Lite</td></tr>
+    <tr><th>LiDAR</th><td>Livox Mid-360 (built-in IMU)</td></tr>
+    <tr><th>Camera</th><td>Fisheye lens camera · 1280 × 800</td></tr>
+    <tr><th>Processor</th><td>Intel® N100</td></tr>
+    <tr><th>Operating system</th><td>Ubuntu 24.04 LTS</td></tr>
+    <tr><th>Connectivity</th><td>Wi-Fi · own hotspot or site Wi-Fi (password or open). Enterprise (802.1X) not supported.</td></tr>
+    <tr><th>Operation</th><td>Web browser (phone · tablet · PC)</td></tr>
+    <tr><th>UI languages</th><td>English · Korean · Japanese</td></tr>
+    <tr><th>Form factor</th><td>Handheld (pole-mounted)</td></tr>
+    <tr><th>Size · weight · power</th><td><span class="tbd">Provided separately once the specification is final</span></td></tr>
+  </table>
+
+  <div class="two" style="margin-top:6mm">
+    <div>
+      <h2 class="sec" style="margin-top:0">In the box</h2>
+      <ul class="plain">
+        <li>RoviMapper Lite unit</li>
+        <li>Built-in software (pre-installed)</li>
+        <li>Quick start guide</li>
+      </ul>
+      <p class="note">The phone, tablet or PC used to operate it is not included.</p>
+    </div>
+    <div>
+      <h2 class="sec" style="margin-top:0">Good to know</h2>
+      <ul class="plain">
+        <li>Recording AprilTag positions needs camera calibration.</li>
+        <li>The web UI has no login. Use it only on a trusted network.</li>
+        <li>Screen examples show demo data, not real scan results.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grow"></div>
+  <div class="contact">
+    <div><b>Contact</b> RovifyLab</div>
+    <div>support@rovifylab.com</div>
+  </div>
+  <div class="foot"><span>Specifications in this document may change without notice. Intel is a trademark of Intel Corporation.</span><span>RoviMapper Lite · 2 / 2</span></div>
+</div>
+</body>
+</html>

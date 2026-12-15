@@ -1,0 +1,14 @@
+/* index pages */
+@font-face { font-family: "Pretendard"; font-weight: 400; src: url("fonts/Pretendard-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Pretendard"; font-weight: 700; src: url("fonts/Pretendard-Bold.woff2") format("woff2"); }
+body { font-family: "Pretendard", sans-serif; color: #1f2328; max-width: 760px; margin: 0 auto; padding: 32px 20px; line-height: 1.6; word-break: keep-all; }
+header img { height: 40px; }
+h1 { font-size: 1.6rem; margin: 24px 0 4px; }
+h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+p.lead { color: #5b636d; margin: 0 0 16px; }
+ul.cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+ul.cards li { border: 1px solid #cfd4da; border-radius: 8px; padding: 14px 16px; }
+ul.cards a { color: #0284c7; font-weight: 700; text-decoration: none; }
+ul.cards a:hover { text-decoration: underline; }
+ul.cards span { display: block; color: #5b636d; font-size: 0.92rem; }
+footer { margin-top: 40px; color: #5b636d; font-size: 0.9rem; border-top: 1px solid #cfd4da; padding-top: 12px; }

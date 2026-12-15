@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RoviMapper Lite · Quick Start Guide</title>
+<link rel="stylesheet" href="../_shared/doc.css">
+<link rel="stylesheet" href="../_shared/datasheet.css">
+</head>
+<body>
+
+<!-- page 1 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Quick start guide</b><br>RoviMapper Lite · Software release of November 2026</div>
+  </div>
+
+  <div class="cover-title" style="display:flex;justify-content:space-between;align-items:center">
+    <div>
+      <div class="kicker">QUICK START GUIDE</div>
+      <h1>RoviMapper Lite</h1>
+      <p>Four steps, from first power-on to downloading your first 3D map.</p>
+    </div>
+    <img src="../_assets/device-unit.jpg" alt="RoviMapper unit" style="height:34mm">
+  </div>
+
+  <div class="steps-strip">
+    <div><b>1</b><strong>Connect</strong><span>Join the scanner’s Wi-Fi and open the web UI.</span></div>
+    <div><b>2</b><strong>Map</strong><span>Press start and walk the site.</span></div>
+    <div><b>3</b><strong>View · download</strong><span>Check the map and save it as a file.</span></div>
+    <div><b>4</b><strong>Localization</strong><span>Track the position inside a saved map.</span></div>
+  </div>
+
+  <h2 class="chap"><span class="n">Before you start</span>What you need</h2>
+  <div class="side">
+    <ul class="plain">
+      <li><b>RoviMapper Lite unit</b></li>
+      <li><b>A device to operate it</b>: your phone, tablet or PC with Wi-Fi and a web browser. No app to install.</li>
+      <li><b>Wi-Fi password and web address</b>: see the information supplied with the product.</li>
+    </ul>
+    <div class="callout">Screen names in this guide are as shown in the English UI. The UI opens in English by default.</div>
+  </div>
+
+  <h2 class="chap"><span class="n">1</span>Connect</h2>
+  <div class="side">
+    <ol class="steps">
+      <li>Turn on RoviMapper.
+        <small>How to power on and charge the scanner is supplied with the product.</small></li>
+      <li>On your device, select <span class="ui">RoviMapperN100</span> in the Wi-Fi list and enter the password.
+        <small>After power-on, wait a moment until it appears in the list.</small></li>
+      <li>Enter the web address in your browser’s address bar.
+        <small>Address format: <span class="mono">http://&lt;scanner address&gt;:5170</span> · The scanner address is supplied with the product.</small></li>
+      <li>When the <span class="ui">Maps</span> screen opens, you are connected. No login is needed.
+        <small>To change the language, open the ≡ menu at the top left › <span class="ui">Settings</span> › <span class="ui">General</span> › <span class="ui">Language</span>.</small></li>
+    </ol>
+    <figure class="shot">
+      <img src="../_assets/ui/en/01-maps.jpg" alt="Maps screen">
+      <figcaption>Maps screen: the list of saved maps. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <div class="callout">While your device is on the scanner’s Wi-Fi (hotspot), it may have no internet access. To use site Wi-Fi instead, see the network switch in <b>5. Settings</b>.</div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 1 / 4</span></div>
+</div>
+
+<!-- page 2 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>RoviMapper Lite</b><br>Quick start guide</div>
+  </div>
+
+  <h2 class="chap"><span class="n">2</span>Map</h2>
+  <div class="side">
+    <div>
+      <ol class="steps">
+        <li>Open the ≡ menu at the top left and press <span class="ui">Mapping</span>.
+          <small>You can also use the <span class="ui">Start Mapping</span> button on the <span class="ui">Maps</span> screen.</small></li>
+        <li>In <span class="ui">Mapping Settings</span>, enter a <span class="ui">Filename</span>.
+          <small>This becomes the name of the saved map.</small></li>
+        <li>Turn on the options you need. (Table below)</li>
+        <li>Press <span class="ui">Start Mapping</span>.</li>
+      </ol>
+    </div>
+    <figure class="shot">
+      <img src="../_assets/ui/en/02-mapping-ready.jpg" alt="Screen before mapping starts">
+      <figcaption>Before mapping: Mapping Settings and the Start Mapping button. (Demo data)</figcaption>
+    </figure>
+  </div>
+
+  <table class="opts" style="margin-top:3mm">
+    <tr><th>Record Rosbag</th><td>Also saves the raw sensor recording (<span class="mono">.bag</span>). You can get it later from the Download screen.</td></tr>
+    <tr><th>Thin walls</th><td>In the saved map, snaps the points of walls, floor and ceiling onto their surface to make them thin. (About 4 cm → 1.5 cm)</td></tr>
+    <tr><th>Remove moving objects</th><td>Erases people or objects that moved during mapping from the saved map.</td></tr>
+  </table>
+
+  <div class="side" style="margin-top:5mm">
+    <div>
+      <ol class="steps" style="counter-reset: s 4">
+        <li>Carry the scanner and walk the site. On screen you can see:
+          <small>the 3D map as it builds · elapsed time · status (<span class="ui">Mapping</span>) · scanner position · camera image</small></li>
+        <li>If needed, press the annotation icon at the top left of the screen to mark points, lines and polygons on the map.</li>
+        <li>When you are done, press the <b>round stop button</b> on screen.
+          <small>The map is saved automatically under the filename you entered. No save dialog appears.</small></li>
+        <li>When saving finishes, the new map appears on the <span class="ui">Maps</span> screen.</li>
+      </ol>
+      <div class="callout warn"><b>Do not turn off the power while saving.</b> After you stop, wait until the message ending “keep the device on.” goes away.</div>
+    </div>
+    <figure class="shot">
+      <img src="../_assets/ui/en/03-mapping-live.jpg" alt="Mapping in progress screen">
+      <figcaption>During mapping: 3D map, elapsed time, stop button. (Demo data)</figcaption>
+    </figure>
+  </div>
+
+  <div class="callout">Mapping cannot be paused. When you stop, the map up to that point is saved. Only one of mapping and localization can run at a time.</div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 2 / 4</span></div>
+</div>
+
+<!-- page 3 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>RoviMapper Lite</b><br>Quick start guide</div>
+  </div>
+
+  <h2 class="chap"><span class="n">3</span>View · download</h2>
+  <div class="side">
+    <div>
+      <ol class="steps">
+        <li>On the <span class="ui">Maps</span> screen, press <span class="ui">View</span> on a map card.
+          <small>A large map takes a few seconds to open the first time.</small></li>
+        <li>Rotate the map, or switch to 2D (seen from above).
+          <small>The <span class="ui">Floor</span> · <span class="ui">Ceiling</span> buttons show only the floor or cut away the ceiling.</small></li>
+        <li>To save files, open <span class="ui">Download</span> from the ≡ menu at the top left.</li>
+        <li>In the list, press the download button of the file you want.
+          <small>You can filter by PCD (3D map) and BAG (raw sensor recording).</small></li>
+      </ol>
+    </div>
+    <figure class="shot">
+      <img src="../_assets/ui/en/05-map-view.jpg" alt="Map view screen">
+      <figcaption>Map view. (Demo data)</figcaption>
+    </figure>
+  </div>
+
+  <table class="opts" style="margin-top:3mm">
+    <tr><th>Robot map tools</th><td>Run <span class="ui">Extract floor</span> → <span class="ui">Generate topology map</span> → <span class="ui">Generate tile map</span> in that order, then use <span class="ui">Download map folder</span> to get the robot map folder (<span class="mono">.tar</span>).</td></tr>
+    <tr><th>Rename · notes · delete</th><td>Use the menu on the map card. For a deleted map, press <span class="ui">Deleted</span> on the Maps screen to open <span class="ui">Recently Deleted</span>, where you can <span class="ui">Restore</span> it or <span class="ui">Delete Permanently</span>.</td></tr>
+  </table>
+  <div class="callout warn">A file deleted on the Download screen cannot be restored from that screen. Download any files you need before you delete.</div>
+
+  <h2 class="chap"><span class="n">4</span>Localization</h2>
+  <div class="side">
+    <div>
+      <ol class="steps">
+        <li>On the <span class="ui">Maps</span> screen, press <span class="ui">Localize</span> on a map card.
+          <small>This button appears only on maps that support localization.</small></li>
+        <li>Localization starts automatically. Wait until the scanner finds its position in the map.</li>
+        <li>When the status turns green and shows <span class="ui">LOCATING</span>, the position has been found. The scanner’s current position is shown on the map.</li>
+        <li>When you are done, press <span class="ui">Stop</span>.</li>
+      </ol>
+    </div>
+    <figure class="shot">
+      <img src="../_assets/ui/en/09-localization.jpg" alt="Localization screen">
+      <figcaption>Localization: the scanner’s position in the map. (Demo data)</figcaption>
+    </figure>
+  </div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 3 / 4</span></div>
+</div>
+
+<!-- page 4 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>RoviMapper Lite</b><br>Quick start guide</div>
+  </div>
+
+  <h2 class="chap"><span class="n">5</span>Settings</h2>
+  <div class="side" style="grid-template-columns: 1fr 78mm">
+    <table class="opts narrow">
+      <tr><th>Language</th><td>In <span class="ui">Settings</span> › <span class="ui">General</span>, choose English, Korean or Japanese.</td></tr>
+      <tr><th>Use site Wi-Fi</th><td>In <span class="ui">Settings</span> › <span class="ui">System Control</span>, press <span class="ui">Switch to Wi-Fi</span> and select a network. After the switch, connect your device to the same Wi-Fi and reopen the web UI at the address shown on screen. Only password or open Wi-Fi is supported. Enterprise (802.1X) networks cannot be joined.</td></tr>
+      <tr><th>Back to hotspot</th><td>On the same screen, press <span class="ui">Switch to Hotspot</span>.</td></tr>
+      <tr><th>If the switch fails</th><td>The scanner returns to the previous network automatically. Reconnect to that network and open the web UI again.</td></tr>
+    </table>
+    <figure class="shot">
+      <img src="../_assets/ui/en/08b-settings-network-hotspot.jpg" alt="Settings screen">
+      <figcaption>Settings › System Control: the network card in hotspot mode. (Demo data)</figcaption>
+    </figure>
+  </div>
+
+  <h2 class="chap"><span class="n">?</span>Troubleshooting</h2>
+  <table class="opts">
+    <tr><th>Scanner not in the Wi-Fi list</th><td>Check that the power is on and wait about 1 minute. If the scanner is not connected to any network, it turns its hotspot back on by itself. If you switched it to site Wi-Fi, it rejoins that Wi-Fi, so connect your device to the same Wi-Fi.</td></tr>
+    <tr><th>Web UI does not open</th><td>Check that your device is on the same Wi-Fi as RoviMapper, and that the address starts with <span class="mono">http://</span> and ends with <span class="mono">:5170</span>.</td></tr>
+    <tr><th>New map not shown</th><td>Right after you stop, the map is still saving. When saving finishes, it appears on the <span class="ui">Maps</span> screen.</td></tr>
+    <tr><th>No Localize button</th><td>It appears only on maps that support localization. Map the place again.</td></tr>
+    <tr><th>Message that it cannot start</th><td>Another mapping or localization is running. Stop it first.</td></tr>
+    <tr><th>Voice note not turned into text</th><td>A voice note (speech bubble) sends the audio to an external service (ElevenLabs) to turn it into text. This needs an internet connection, a registered service key (<span class="ui">Settings</span> › <span class="ui">Speech</span>) and an HTTPS connection.</td></tr>
+  </table>
+
+  <h2 class="chap"><span class="n">!</span>Cautions</h2>
+  <ul class="plain">
+    <li>The scanner’s web UI has no login. Anyone on the same Wi-Fi can operate it, so use it only on a trusted network.</li>
+    <li>Do not turn off the power while a map is saving.</li>
+    <li>Raw sensor recordings (BAG) are not deleted automatically. Delete files you no longer need on the Download screen to free up storage.</li>
+  </ul>
+
+  <div class="grow"></div>
+  <div class="contact">
+    <div><b>Technical support</b> RovifyLab</div>
+    <div>support@rovifylab.com</div>
+  </div>
+  <div class="foot"><span>Screen layouts may differ by software version.</span><span>Quick start guide · 4 / 4</span></div>
+</div>
+</body>
+</html>

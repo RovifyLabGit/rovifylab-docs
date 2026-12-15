@@ -1,0 +1,79 @@
+/* datasheet + quick start layout */
+.kicker { font-size: 8pt; font-weight: 600; letter-spacing: 0.22em; color: var(--accent); }
+.hero { display: grid; grid-template-columns: 1fr 44mm; gap: 8mm; align-items: center; margin-top: 7mm; }
+.hero h1 { font-size: 30pt; font-weight: 700; line-height: 1.15; margin-top: 1mm; }
+.hero .tagline { font-size: 13pt; font-weight: 500; margin-top: 2mm; }
+.hero .intro { font-size: 9.8pt; line-height: 1.75; color: #3a4047; margin-top: 3.5mm; max-width: 118mm; }
+.hero-img { text-align: center; }
+.hero-img img { height: 52mm; }
+
+.flow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; margin-top: 6mm; }
+.flow > div { border-top: 0.5mm solid var(--ink); padding-top: 2mm; }
+.flow b { font-size: 9pt; color: var(--accent); font-weight: 700; }
+.flow h3 { font-size: 11.5pt; font-weight: 600; display: inline; margin-left: 1.5mm; }
+.flow p { font-size: 8.8pt; color: #3a4047; margin-top: 0.8mm; line-height: 1.6; }
+
+figure.shot { margin: 6mm 0 0; }
+figure.shot img { width: 100%; display: block; border: 0.2mm solid var(--line); border-radius: 1.2mm; }
+figure.shot figcaption { font-size: 7.8pt; color: var(--soft); margin-top: 1.2mm; }
+
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.5mm 6mm; }
+.features h3 { font-size: 9.8pt; font-weight: 600; }
+.features p { font-size: 8.6pt; color: #3a4047; line-height: 1.6; margin-top: 0.4mm; }
+
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; align-items: start; }
+.two figure.shot { margin-top: 0; }
+.outputs th { width: 22mm; font-size: 8.6pt; text-align: left; }
+.outputs td { font-size: 8.8pt; line-height: 1.5; }
+.mono { font-family: ui-monospace, Menlo, monospace; font-size: 0.92em; }
+
+.spec th { width: 38mm; text-align: left; font-size: 9pt; }
+.spec td { font-size: 9.2pt; }
+.spec th, .spec td { padding: 1.5mm 2.6mm; border-left: 0; border-right: 0; }
+.spec th { background: none; }
+
+ul.plain { margin: 0; padding-left: 4.2mm; font-size: 9pt; }
+ul.plain li { margin: 0.6mm 0; line-height: 1.6; }
+.note { font-size: 8.2pt; color: var(--soft); margin-top: 1.5mm; }
+
+.contact {
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--wash); padding: 2.6mm 3.5mm; margin-bottom: 4mm; font-size: 9pt;
+}
+
+/* quick start */
+.cover-title { margin-top: 6mm; }
+.cover-title h1 { font-size: 24pt; font-weight: 700; line-height: 1.2; }
+.cover-title p { font-size: 10pt; color: #3a4047; margin-top: 1.5mm; }
+
+.steps-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin-top: 5mm; }
+.steps-strip > div { border-top: 0.5mm solid var(--ink); padding-top: 1.6mm; font-size: 8.8pt; line-height: 1.5; }
+.steps-strip b { color: var(--accent); margin-right: 1.2mm; }
+.steps-strip strong { font-weight: 600; font-size: 10pt; }
+.steps-strip span { display: block; color: #3a4047; }
+
+h2.chap { font-size: 14pt; font-weight: 700; margin: 5mm 0 2.5mm; display: flex; align-items: baseline; gap: 2.5mm; }
+h2.chap .n { color: var(--accent); font-size: 11pt; }
+h2.chap:first-of-type { margin-top: 6mm; }
+
+ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; font-size: 9.3pt; }
+ol.steps > li { counter-increment: s; position: relative; padding-left: 7.5mm; margin: 1.8mm 0; line-height: 1.6; }
+ol.steps > li::before {
+  content: counter(s); position: absolute; left: 0; top: 0.3mm;
+  width: 5mm; height: 5mm; border-radius: 50%; background: var(--ink); color: #fff;
+  font-size: 7.8pt; font-weight: 600; text-align: center; line-height: 5mm;
+}
+ol.steps li small { display: block; color: var(--soft); font-size: 8.3pt; line-height: 1.5; }
+.ui { font-weight: 600; white-space: nowrap; }
+
+.side { display: grid; grid-template-columns: 1fr 98mm; gap: 7mm; align-items: start; }
+.side figure.shot { margin-top: 0; }
+
+.callout { border-left: 0.8mm solid var(--accent); background: var(--wash); padding: 2mm 3mm; font-size: 8.8pt; line-height: 1.6; margin-top: 3mm; }
+.callout.warn { border-left-color: #c2410c; }
+.callout b { font-weight: 600; }
+
+.opts th { width: 44mm; text-align: left; font-size: 8.8pt; }
+.opts td { font-size: 8.8pt; line-height: 1.5; }
+.opts th, .opts td { padding: 1.2mm 2.4mm; }
+.opts.narrow th { width: 30mm; }
