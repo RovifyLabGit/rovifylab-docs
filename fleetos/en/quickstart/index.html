@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fleet OS · Quick start guide</title>
+<link rel="stylesheet" href="../_shared/doc.css">
+<link rel="stylesheet" href="../_shared/datasheet.css">
+</head>
+<body>
+
+<!-- page 1 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Quick start guide</b><br>Fleet OS · December 2026 release</div>
+  </div>
+
+  <div class="cover-title">
+    <div class="kicker">QUICK START GUIDE</div>
+    <h1>Fleet OS</h1>
+    <p>From your first sign-in to your first running job.</p>
+  </div>
+
+  <div class="steps-strip">
+    <div><b>1</b><strong>Sign in</strong><span>Open Fleet OS in a browser and look around.</span></div>
+    <div><b>2</b><strong>Prepare</strong><span>Add a robot and publish the site map.</span></div>
+    <div><b>3</b><strong>Run</strong><span>Describe a job and send it to a robot.</span></div>
+    <div><b>4</b><strong>Watch · stop</strong><span>Follow the fleet and stop it when needed.</span></div>
+  </div>
+
+  <h2 class="chap"><span class="n">Before</span>What you need</h2>
+  <ul class="plain">
+        <li><b>Fleet OS on your site server</b>, already installed.</li>
+        <li><b>The address and your account</b>: ask your Fleet OS administrator.</li>
+        <li><b>A PC with a web browser</b> on the same network.</li>
+        <li><b>A robot running AgentDrive</b>, already connected to Fleet OS, and <b>a map of the site</b>.</li>
+  </ul>
+  <div class="callout">Button and screen names are written as they appear in the <b>English</b> screens.</div>
+  <h2 class="chap"><span class="n">1</span>Sign in</h2>
+  <div class="side">
+    <ol class="steps">
+      <li>Open the Fleet OS address in your web browser.</li>
+      <li>Choose the language with the button at the bottom left.
+        <small>The button shows the language you can switch to. The screen opens in English first.</small></li>
+      <li>Enter your <span class="ui">Email</span> and <span class="ui">Password</span>, then click <span class="ui">Sign In</span>.</li>
+      <li>If asked, enter the <span class="ui">Two-Factor Code</span>.
+        <small>This appears only if two-factor sign-in is on for your account.</small></li>
+      <li>The <span class="ui">Robots</span> page opens. You are signed in.</li>
+    </ol>
+    <figure class="shot" style="width:62mm;margin-left:auto;margin-right:auto">
+      <img src="../_assets/ui/en/01-sign-in.jpg" alt="Sign-in screen">
+      <figcaption>Sign-in screen. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <div class="callout">Forgot your password? Ask your administrator to reset it. The reset screen says a link was sent, but this release sends no email.</div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 1 / 5</span></div>
+</div>
+
+<!-- page 2 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Fleet OS</b><br>Quick start guide</div>
+  </div>
+  <h2 class="chap"><span class="n">2</span>Dashboard</h2>
+  <div class="side">
+    <div>
+      <p>The icons on the left open each screen. Hold the pointer over an icon to see its name.</p>
+    <ol class="steps">
+      <li>Click <span class="ui">Dashboard</span>.</li>
+      <li>Scroll to the cards below for the last 7 days.
+        <small>Utilization &amp; Distance · Battery Trends · Errors &amp; Faults · Mission Throughput</small></li>
+      <li>In <span class="ui">Fleet Logs</span>, click <span class="ui">View all</span> for more events.
+        <small>You can filter by category, level and event type.</small></li>
+    </ol>
+    </div>
+    <figure class="shot">
+      <img src="../_assets/ui/en/02-dashboard.jpg" alt="Dashboard screen">
+      <figcaption>Dashboard: records for the last 7 days. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <div class="callout warn"><b>Only the four cards above and Fleet Logs show your robots.</b> Every other card on this page, including the totals at the top, <span class="ui">Live Alerts</span> and the safety figures, shows sample figures in this release. They are not your site’s data.</div>
+  <h2 class="chap"><span class="n">3</span>Add a robot</h2>
+  <div class="side">
+    <ol class="steps">
+      <li>Open <span class="ui">Robots</span> and click <span class="ui">+ Add Robot</span>.</li>
+      <li>Enter a <span class="ui">Name</span> and the <span class="ui">Serial Number</span>.
+        <small>Each serial number can be used only once.</small></li>
+      <li>Choose the <span class="ui">Type</span>.
+        <small>The fields without an asterisk are optional.</small></li>
+      <li>Click <span class="ui">Register Robot</span>.</li>
+      <li>Find the robot in the <span class="ui">All Robots</span> list. It stays offline until it is connected.</li>
+    </ol>
+    <figure class="shot">
+      <img src="../_assets/ui/en/03-add-robot.jpg" alt="Register New Robot screen">
+      <figcaption>Register New Robot. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <div class="callout"><b>Registering does not connect the robot.</b> The robot also needs connection software and a one-time key. Contact support@rovifylab.com to connect a new robot. Fleet OS can send jobs only to robots running AgentDrive.</div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 2 / 5</span></div>
+</div>
+
+<!-- page 3 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Fleet OS</b><br>Quick start guide</div>
+  </div>
+  <h2 class="chap"><span class="n">4</span>Maps and zones</h2>
+  <div class="side">
+    <ol class="steps">
+      <li>Open <span class="ui">Map Editor</span> and choose the <span class="ui">Maps</span> tab.</li>
+      <li>Click <span class="ui">+ Upload Map</span> and choose the map file.
+        <small>Files: <span class="mono">.pcd</span> · <span class="mono">.ply</span> · <span class="mono">.zip</span>. You can also drag the file in.</small></li>
+      <li>Choose a drawing tool and draw a zone on the map.
+        <small>See the table below.</small></li>
+      <li>Enter a <span class="ui">Name</span>, choose a <span class="ui">Type</span> and click <span class="ui">Create Zone</span>.</li>
+    </ol>
+    <figure class="shot">
+      <img src="../_assets/ui/en/05-map-2d.jpg" alt="Map Editor screen">
+      <figcaption>Map Editor in 2D: zones, stops and the paths between them. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <table class="opts" style="margin-top:3mm">
+    <tr><th><span class="ui">Draw Rectangle</span> (R)</th><td>Draws a rectangular zone.</td></tr>
+    <tr><th><span class="ui">Draw Circle</span> (C)</th><td>Draws a round zone.</td></tr>
+    <tr><th><span class="ui">Draw Rack</span> (K)</th><td>Draws a storage rack.</td></tr>
+    <tr><th><span class="ui">Edit Zone</span> (E)</th><td>Changes a zone. Zones can be moved and resized only in 2D: click <span class="ui">Switch to 2D</span> first.</td></tr>
+    <tr><th><span class="ui">Place Node</span> (N)</th><td>Adds a stop that robots can be sent to.</td></tr>
+    <tr><th><span class="ui">Draw Edge</span> (L)</th><td>Connects two stops with a path.</td></tr>
+  </table>
+  <div class="side" style="margin-top:5mm">
+    <ol class="steps" style="counter-reset: s 4">
+      <li>Place the stops and connect them.
+        <small>Or open the <span class="ui">Graph</span> tab and click <span class="ui">+ Generate Graph</span> to make them from the zones, then check the result.</small></li>
+      <li>Click <span class="ui">Save</span>, then <span class="ui">Save Version</span>.
+        <small>You can add a short note about the change.</small></li>
+      <li>Click <span class="ui">Publish</span>.
+        <small>This publishes the last saved version.</small></li>
+      <li>The map now appears in <span class="ui">Fleet View</span>.</li>
+    </ol>
+    <figure class="shot">
+      <img src="../_assets/ui/en/04-map-3d.jpg" alt="Map Editor in 3D">
+      <figcaption>The same map in 3D. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <div class="callout"><b>Save and Publish are separate.</b> Operators see your changes only after <span class="ui">Publish</span>.</div>
+  <div class="callout warn">A zone drawn on the map does not replace safety measures on site. Keep physical barriers and the safety devices on the robot in place.</div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 3 / 5</span></div>
+</div>
+
+<!-- page 4 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Fleet OS</b><br>Quick start guide</div>
+  </div>
+  <h2 class="chap"><span class="n">5</span>Build and run a workflow</h2>
+  <p>A workflow is a job made of steps, such as “go to Receiving, wait, go to Packing”.</p>
+  <div class="side" style="margin-top:2mm">
+    <ol class="steps">
+      <li>Open <span class="ui">Workflows</span> and click <span class="ui">+ Create Workflow</span>.</li>
+      <li>Type the job in plain words and send it.
+        <small>Answer the questions if the AI asks for details.</small></li>
+      <li>Check every step under <span class="ui">Workflow Definition</span>.
+        <small>To change something, write another message.</small></li>
+      <li>Click <span class="ui">Accept Workflow</span>, enter a name and click <span class="ui">Create Workflow</span>.</li>
+    </ol>
+    <figure class="shot">
+      <img src="../_assets/ui/en/06-workflow-create.jpg" alt="Create Workflow with AI screen">
+      <figcaption>Create Workflow with AI. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <div class="side" style="margin-top:4mm">
+    <ol class="steps" style="counter-reset: s 4">
+      <li>Open the workflow and click <span class="ui">Publish</span>.</li>
+      <li>Click <span class="ui">Deploy</span> and tick the robots.
+        <small>Make sure the area around them is clear.</small></li>
+      <li>Click <span class="ui">Deploy to 1 robot</span>. The button shows how many robots you ticked.</li>
+    </ol>
+    <figure class="shot" style="width:60mm;margin-left:auto;margin-right:auto">
+      <img src="../_assets/ui/en/07-deploy.jpg" alt="Deploy Workflow dialog">
+      <figcaption>Choosing the robots. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <div class="callout warn"><b>Deploy starts the job at once.</b> The robots may begin to move as soon as you click.</div>
+  <div class="side" style="margin-top:4mm">
+    <div>
+      <p>While a workflow runs, its page shows:</p>
+      <table class="opts narrow" style="margin-top:2mm">
+    <tr><th><span class="ui">Pause</span></th><td>Holds the run. Wait until the robot confirms.</td></tr>
+    <tr><th><span class="ui">Resume</span></th><td>Sends the current step again. Check the robot first.</td></tr>
+    <tr><th><span class="ui">Stop</span></th><td>Ends the run. This cannot be undone.</td></tr>
+    <tr><th><span class="ui">Run History</span></th><td>Lists earlier runs.</td></tr>
+      </table>
+    </div>
+    <figure class="shot">
+      <img src="../_assets/ui/en/08-workflow-run.jpg" alt="Workflow page during a run">
+      <figcaption>A workflow during a run. (Demo data)</figcaption>
+    </figure>
+  </div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 4 / 5</span></div>
+</div>
+
+<!-- page 5 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Fleet OS</b><br>Quick start guide</div>
+  </div>
+  <h2 class="chap"><span class="n">6</span>Watch the fleet</h2>
+  <div class="side">
+    <ol class="steps">
+      <li>Open <span class="ui">Fleet View</span> and choose the <span class="ui">Site</span> and <span class="ui">Map</span>.</li>
+      <li>Click a robot in the list.
+        <small>Battery, speed, current task and health open on the right.</small></li>
+      <li>To send carts to a stop, tick them and click <span class="ui">Dispatch to Nodes</span>.
+        <small>Pick the stops, review, then send.</small></li>
+    </ol>
+    <figure class="shot" style="width:80mm;margin-left:auto">
+      <img src="../_assets/ui/en/09-fleet-view.jpg" alt="Fleet View screen">
+      <figcaption>Fleet View. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <h2 class="chap" style="margin-top:3mm"><span class="n">7</span>Alerts and stopping</h2>
+  <p>Low battery, lost connections and failed missions appear in <span class="ui">Fleet Logs</span> on the dashboard. No message is sent to you, so check them regularly.</p>
+  <div class="side" style="margin-top:1.5mm">
+    <ol class="steps">
+      <li>Open <span class="ui">Robots</span>. For the whole fleet, click <span class="ui">Remote stop</span> under <span class="ui">Quick Actions</span>.
+        <small>For some robots, tick them and click <span class="ui">Remote stop selected</span>. The whole-fleet stop covers every site.</small></li>
+      <li>Type <b>ESTOP</b> and click <span class="ui">Send remote stop</span>.</li>
+      <li>Check that each robot shows <span class="ui">Motors off</span> and <span class="ui">Standing still</span>. Go to any robot that does not.</li>
+      <li>To start again, release the stop at the robot.</li>
+    </ol>
+    <figure class="shot" style="width:56mm;margin-left:auto;margin-right:auto">
+      <img src="../_assets/ui/en/10-remote-stop.jpg" alt="Remote stop result">
+      <figcaption>One of four robots has not confirmed. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <div class="callout warn"><b>In an emergency, press the emergency stop button on the robot.</b> Remote stop uses the network and may not arrive.</div>
+  <h2 class="chap" style="margin-top:3mm"><span class="n">8</span>When something goes wrong</h2>
+  <table class="opts">
+    <tr><th>Account is locked</th><td>Too many failed sign-ins. Wait and try again later, or ask your administrator.</td></tr>
+    <tr><th>A button is missing</th><td>Your role may not allow it. Ask your administrator.</td></tr>
+    <tr><th><span class="ui">Offline</span></th><td>Check the robot’s power and network. Its last position may be out of date.</td></tr>
+    <tr><th><span class="ui">Can't take work</span></th><td>Open the robot to read the reason, for example <span class="ui">Position unknown</span> or <span class="ui">Manual control</span>, and clear it at the robot.</td></tr>
+    <tr><th>Map not in Fleet View</th><td>Open it in <span class="ui">Map Editor</span>, then click <span class="ui">Save</span> and <span class="ui">Publish</span>.</td></tr>
+    <tr><th>Cannot deploy</th><td>Read the warning on its page, fix it with <span class="ui">Refine with AI</span>, then click <span class="ui">Publish</span>.</td></tr>
+  </table>
+  <p class="note">Still stuck? Write to support@rovifylab.com.</p>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 5 / 5</span></div>
+</div>
+</body>
+</html>

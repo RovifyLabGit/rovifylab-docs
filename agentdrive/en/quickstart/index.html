@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentDrive · Quick Start Guide</title>
+<link rel="stylesheet" href="../_shared/doc.css">
+<link rel="stylesheet" href="../_shared/datasheet.css">
+</head>
+<body>
+
+<!-- page 1 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Quick start guide</b><br>AgentDrive · Software release of December 2026</div>
+  </div>
+
+  <div class="cover-title" style="display:flex;justify-content:space-between;align-items:center">
+    <div>
+      <div class="kicker">QUICK START GUIDE</div>
+      <h1>AgentDrive</h1>
+      <p>From opening the web UI to sending the robot to its first goal.</p>
+    </div>
+    <div style="text-align:center"><img src="../_assets/agentdrive-max.webp" alt="AgentDrive controller" style="height:27mm"><div class="note" style="margin-top:0">AgentDrive Max</div></div>
+  </div>
+
+  <div class="steps-strip">
+    <div><b>1</b><strong>Open</strong><span>Open the robot’s web page and check its status.</span></div>
+    <div><b>2</b><strong>Map</strong><span>Drive the robot around the site once.</span></div>
+    <div><b>3</b><strong>Position</strong><span>Start on the map and check where the robot is.</span></div>
+    <div><b>4</b><strong>Drive</strong><span>Send it to a goal and save places.</span></div>
+  </div>
+
+  <h2 class="chap"><span class="n">Before you start</span>What you need</h2>
+  <div class="side" style="grid-template-columns:1fr 66mm">
+    <ul class="plain">
+      <li><b>A robot with AgentDrive</b>, installed and set up: sensors, motors and robot profile.</li>
+      <li><b>A device to operate it</b>: a PC is best for mapping. A tablet or phone can show the screen, but step 4 needs a mouse. No app to install.</li>
+      <li><b>Network details and web address</b>: see the information supplied with the product.</li>
+      <li><b>A clear area</b>, and someone within reach of the robot’s emergency stop button.</li>
+    </ul>
+    <div class="callout" style="margin-top:0">Screen names in this guide are as shown in the UI, which is in English. Hold the pointer over an icon at the top right to see its name. On a phone, the icons are in the <span class="ui">More</span> (⋮) menu.</div>
+  </div>
+
+  <h2 class="chap"><span class="n">1</span>Open the web UI</h2>
+    <ol class="steps">
+      <li>Turn on the robot.
+        <small>How to power on and charge is supplied with the robot.</small></li>
+      <li>Connect your device to the same network as the robot.</li>
+      <li>Enter the web address in your browser’s address bar.
+        <small>Address format: <span class="mono">http://&lt;robot address&gt;:9090</span> · The robot address is supplied with the product.</small></li>
+      <li>When <span class="ui">AgentDrive Configurator</span> opens, you are connected. No login is needed.
+        <small>The map view is in the middle, the status is at the top and the side panel is on the right. If the side panel is closed, press ☰ (<span class="ui">Side Panel</span>).</small></li>
+    </ol>
+
+  <h2 class="sec">Check the top bar</h2>
+  <table class="opts">
+    <tr><th>ROBOT</th><td>Shows the name of your robot.</td></tr>
+    <tr><th>LiDAR · IMU · Motor</th><td>Green means connected. If one is not green, see Troubleshooting.</td></tr>
+    <tr><th>SLAM</th><td>Map and position function. Green: running. Yellow: not started. Red: stopped or failed.</td></tr>
+    <tr><th>Battery</th><td>Charge left, in %.</td></tr>
+  </table>
+  <div class="callout warn"><b>The motors can switch on by themselves after power-on.</b> Keep people and objects away from the robot before you turn it on.</div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 1 / 4</span></div>
+</div>
+
+<!-- page 2 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>AgentDrive</b><br>Quick start guide</div>
+  </div>
+
+  <h2 class="chap"><span class="n">2</span>Make a map</h2>
+    <ol class="steps">
+      <li>In the side panel, find <span class="ui">SLAM Control</span>. Set <span class="ui">Map Source</span> to <span class="ui">Build from Scan</span>.
+        <small>The LiDAR must be connected.</small></li>
+      <li>Set <span class="ui">Mapping Mode</span> to <span class="ui">Mapping (build / extend)</span>.
+        <small>Choose both again after every power-on, even if they already show these values: pick the other option, then this one.</small></li>
+      <li>Press <span class="ui">Start</span>.
+        <small>Wait until the line under the buttons shows <span class="ui">Mapping ✓</span>.</small></li>
+      <li>Open <span class="ui">Motor Control</span> at the top right. Select <span class="ui">SLOW</span>.
+        <small>If the motors are off, press <span class="ui">Enable</span>.</small></li>
+      <li>Press and hold an arrow to drive. Let go to stop.
+        <small>Drive slowly through every area the robot will use. Return to places you have already passed.</small></li>
+      <li>When the map is complete, stop the robot and press <span class="ui">Stop</span> in <span class="ui">SLAM Control</span>.
+        <small>The map is saved automatically.</small></li>
+      <li>When <span class="ui">Map saved as …</span> appears, press <span class="ui">Rename…</span>, enter a name and press <span class="ui">OK</span>.
+        <small>Use letters, digits, <span class="mono">_</span> and <span class="mono">-</span> only.</small></li>
+    </ol>
+  <div class="callout warn"><b>Rename every new map.</b> New maps are saved under the same default name, so the next one can replace a map you did not rename. Do not turn off the power until <span class="ui">Map saved as …</span> appears.</div>
+
+  <h2 class="sec" style="margin-top:6mm">Manual driving</h2>
+  <table class="opts">
+    <tr><th>SLOW · MID · FAST</th><td>Speed steps. Start with <span class="ui">SLOW</span>.</td></tr>
+    <tr><th>■ button</th><td>Stops the robot.</td></tr>
+    <tr><th>Phone</th><td>A page with a touch stick is at <span class="mono">/mobileweb</span> on the same address.</td></tr>
+  </table>
+  <div class="callout">Already have a map? Press the upload button (⬆) next to the map list to add a <span class="mono">.pcd</span> file. The list appears when <span class="ui">Map Source</span> is <span class="ui">Load Saved Map</span>.</div>
+
+  <h2 class="chap"><span class="n">3</span>Set the robot’s position on the map</h2>
+  <div class="two">
+    <div>
+    <ol class="steps">
+      <li>In <span class="ui">SLAM Control</span>, set <span class="ui">Map Source</span> to <span class="ui">Load Saved Map</span> and select your map.</li>
+      <li>Set <span class="ui">Mapping Mode</span> to <span class="ui">Localization (track map)</span>.</li>
+      <li>Press <span class="ui">Start</span>. The robot looks for its position on the map.
+        <small>On some setups the robot turns on the spot while it searches. Keep the area around it clear.</small></li>
+      <li>Wait for <span class="ui">Localized ✓</span>.
+        <small>Check that the live scan lines up with the walls on the map.</small></li>
+    </ol>
+    </div>
+    <div>
+      <h2 class="sec" style="margin-top:0">If the position is wrong or not found</h2>
+    <ol class="steps">
+      <li>Open <span class="ui">Debug</span> at the top right and select the <span class="ui">Localization</span> tab.</li>
+      <li>In the <span class="ui">Initialize</span> row, press ⌖.
+        <small>If the map is not on screen, press <span class="ui">Visualize</span> in <span class="ui">SLAM Control</span> first.</small></li>
+      <li>On the map, press where the robot really is and drag in the direction it faces.
+        <small>This fills in x, y and θ.</small></li>
+      <li>Press <span class="ui">Initialize</span> and wait for <span class="ui">Localized ✓</span>.</li>
+    </ol>
+    </div>
+  </div>
+
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 2 / 4</span></div>
+</div>
+
+<!-- page 3 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>AgentDrive</b><br>Quick start guide</div>
+  </div>
+
+  <h2 class="chap"><span class="n">4</span>Send the robot to a goal</h2>
+  <div class="side" style="grid-template-columns:1fr 92mm">
+    <ol class="steps">
+      <li>Open <span class="ui">Navigation</span> at the top right. Leave <span class="ui">Mode</span> on <span class="ui">Surge (avoid obstacles)</span>.
+        <small>Only the modes marked <span class="ui">(avoid obstacles)</span> plan a way around obstacles.</small></li>
+      <li>Double-click the goal on the map.</li>
+      <li>Move the mouse to aim the arrow in the direction the robot should face.
+        <small>To cancel, press Esc or right-click.</small></li>
+      <li>Click once. <b>The robot starts to drive.</b>
+        <small>If the motors were not enabled, this enables them.</small></li>
+    </ol>
+    <figure class="shot">
+      <img src="../_assets/route-map.webp" alt="Route on the map">
+      <figcaption>Map view: the robot (blue arrow) on a route through six saved places. (Demo data)</figcaption>
+    </figure>
+  </div>
+  <div class="callout warn">Check that the path is clear before the last click. Stay within reach of the robot’s emergency stop button on a new route.</div>
+
+  <h2 class="chap"><span class="n">5</span>Save places</h2>
+    <ol class="steps">
+      <li>Drive the robot to the place. Open <span class="ui">Nav Graph</span> at the top right and press <span class="ui">+ Here</span>.
+        <small>This saves the robot’s position as a numbered node. With <span class="ui">+ Click</span> you place nodes by clicking on the map instead.</small></li>
+      <li>Choose the type in the node’s row.
+        <small><span class="ui">general</span> · <span class="ui">waypoint</span> · <span class="ui">charging</span> · <span class="ui">pickup</span> · <span class="ui">dropoff</span> · <span class="ui">home</span></small></li>
+      <li>For a docking place, check the heading (θ) and choose <span class="ui">fwd</span> or <span class="ui">bwd</span>.
+        <small>The robot then docks there slowly, forward or backward.</small></li>
+      <li>Press <span class="ui">Map default</span>.
+        <small>The places now load with this map every time. <span class="ui">Save</span> alone only makes a separate file.</small></li>
+      <li>Press <span class="ui">Go</span> in a node’s row to send the robot there.</li>
+    </ol>
+  <table class="opts" style="margin-top:3mm">
+    <tr><th>Several places in order</th><td>In <span class="ui">Navigation</span>, set <span class="ui">Mode</span> to <span class="ui">SURGE Nodes (sequential)</span>. Enter the node numbers, for example <span class="mono">1,3,5</span>, and press <span class="ui">Go</span> beside them. <span class="ui">Wait</span> is the time at each stop, in seconds.</td></tr>
+    <tr><th>Change or delete</th><td>Edit x, y or θ in the node’s row, or press <span class="ui">X</span> to delete it. Press <span class="ui">Map default</span> again afterwards.</td></tr>
+  </table>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Quick start guide · 3 / 4</span></div>
+</div>
+
+<!-- page 4 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>AgentDrive</b><br>Quick start guide</div>
+  </div>
+
+  <h2 class="chap"><span class="n">6</span>Stop and recover</h2>
+  <table class="opts">
+    <tr><th>In an emergency</th><td>Press the <b>emergency stop button on the robot</b>. Do not rely on the web page.</td></tr>
+    <tr><th>Pause a drive</th><td>Press <span class="ui">Stop</span> in <span class="ui">Navigation</span>. Press <span class="ui">Go</span> to continue. To discard the drive, press <span class="ui">Stop</span> again.</td></tr>
+    <tr><th>Switch off the motors</th><td>Press <span class="ui">E-Stop</span> in <span class="ui">Motor Control</span>. The K key does the same where keyboard driving is turned on.</td></tr>
+    <tr><th>Start again after E-Stop</th><td>Check that the area is clear. Press <span class="ui">Enable</span> in <span class="ui">Motor Control</span>. To continue a paused drive, press <span class="ui">Go</span> in <span class="ui">Navigation</span>.</td></tr>
+  </table>
+  <div class="callout warn"><b>After an on-screen E-Stop the wheels may roll freely.</b> The motors are off and may not brake. Take care on slopes and with loads. An on-screen E-Stop stays in force after a restart, until you press Enable.</div>
+
+  <h2 class="chap"><span class="n">?</span>Troubleshooting</h2>
+  <table class="opts">
+    <tr><th>Web UI does not open</th><td>Check that your device is on the robot’s network, and that the address starts with <span class="mono">http://</span> and ends with <span class="mono">:9090</span>.</td></tr>
+    <tr><th>LiDAR or Motor is not green</th><td>Check the power and cables. For the motors, press <span class="ui">Reconnect</span> in <span class="ui">Motor Control</span>, then <span class="ui">Enable</span>.</td></tr>
+    <tr><th>Please select a map file first</th><td>Choose a map in the list under <span class="ui">Load Saved Map</span>, then press <span class="ui">Start</span>.</td></tr>
+    <tr><th>Place not found ⚠ · still searching</th><td>Set the position by hand (step 3). If the site has changed a lot, make a new map.</td></tr>
+    <tr><th>Lost ✗ or Drifting ⚠</th><td>Stop the robot. Set the position by hand (step 3).</td></tr>
+    <tr><th>Map goal not accepted</th><td>Read the reason shown after it. Check for <span class="ui">Localized ✓</span>, and press <span class="ui">Enable</span> if the robot was stopped.</td></tr>
+    <tr><th>Way blocked by an obstacle: waiting</th><td>Clear the path. The robot continues by itself, so stand clear.</td></tr>
+    <tr><th>Saved places are gone after a restart</th><td>Press <span class="ui">Map default</span> after every change in <span class="ui">Nav Graph</span>.</td></tr>
+    <tr><th>Trial over</th><td>The licence is not active. Open <span class="ui">Device Setup</span> › <span class="ui">License</span>, or contact us.</td></tr>
+  </table>
+
+  <h2 class="chap"><span class="n">!</span>Cautions</h2>
+  <ul class="plain">
+      <li>The web UI has no login. Anyone on the same network can drive the robot, so use it only on a trusted network.</li>
+      <li>A new arrow key, button or stick input takes over from automatic driving at once, from any open page. Agree on who is driving.</li>
+      <li>Obstacle avoidance does not replace the robot’s safety equipment. LiDAR may not see glass or very low objects.</li>
+  </ul>
+
+  <div class="grow"></div>
+  <div class="contact">
+    <div><b>Technical support</b> RovifyLab</div>
+    <div>support@rovifylab.com</div>
+  </div>
+  <div class="foot"><span>Screen layouts may differ by software version.</span><span>Quick start guide · 4 / 4</span></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentDrive · Datasheet</title>
+<link rel="stylesheet" href="../_shared/doc.css">
+<link rel="stylesheet" href="../_shared/datasheet.css">
+</head>
+<body>
+
+<!-- page 1 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Datasheet</b><br>AgentDrive · December 2026</div>
+  </div>
+
+  <div class="hero" style="grid-template-columns:1fr 58mm">
+    <div class="hero-text">
+      <div class="kicker">ROBOT CONTROLLER</div>
+      <h1>AgentDrive</h1>
+      <p class="tagline">Turns a machine into a robot that drives itself.</p>
+      <p class="intro">AgentDrive is the controller that goes in the robot. It makes a map of your site, finds its position on that map and drives between the places you save. No floor tape or markers. Operate it from a web browser, with no app to install.</p>
+    </div>
+    <div class="hero-img"><img src="../_assets/agentdrive-max.webp" alt="AgentDrive controller" style="width:58mm;height:auto"><div class="note">AgentDrive Max</div></div>
+  </div>
+
+  <div class="flow">
+    <div><b>1</b><h3>Map</h3><p>Drive the robot around the site once to make the map.</p></div>
+    <div><b>2</b><h3>Save places</h3><p>Mark stops and docking places on the map.</p></div>
+    <div><b>3</b><h3>Drive</h3><p>Pick a place. The robot plans its path and goes.</p></div>
+  </div>
+
+  <figure class="shot" style="width:84%;margin-left:auto;margin-right:auto">
+    <img src="../_assets/route-map.webp" alt="Route on the map">
+    <figcaption>Map view: the robot (blue arrow) on a route through six saved places. (Demo data)</figcaption>
+  </figure>
+
+  <h2 class="sec">Key features</h2>
+  <div class="features">
+    <div><h3>Mapping by driving</h3><p>The map grows on screen as you drive the robot. It is saved when you stop.</p></div>
+    <div><h3>Finds its position</h3><p>Matches what the LiDAR sees to the saved map. It can search the whole map at start-up.</p></div>
+    <div><h3>Drives around obstacles</h3><p>In the modes marked ‘avoid obstacles’, it plans a path around what the LiDAR sees, or waits.</p></div>
+    <div><h3>Docking</h3><p>Lines up and docks slowly, forward or backward, at the docking places you save.</p></div>
+    <div><h3>Saved places and routes</h3><p>Send the robot to one place, or through several in order, with a wait at each stop.</p></div>
+    <div><h3>Browser control</h3><p>Map, position, battery, manual driving and settings on one web page.</p></div>
+  </div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>AgentDrive · 1 / 2</span></div>
+</div>
+
+<!-- page 2 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>AgentDrive</b><br>Datasheet</div>
+  </div>
+
+  <h2 class="sec" style="margin-top:6mm">Specifications</h2>
+  <table class="spec">
+    <tr><th>Functions</th><td>Mapping · positioning · path planning · obstacle avoidance · docking</td></tr>
+    <tr><th>Supply</th><td>Controller unit, or software licence for your own computer</td></tr>
+    <tr><th>Sensors</th><td>2D / 3D LiDAR · camera · IMU · wheel odometry. The set is chosen per robot.</td></tr>
+    <tr><th>Floor tape or markers</th><td>Not needed</td></tr>
+    <tr><th>Drive type</th><td>Differential drive. Other types: <span class="tbd">Provided separately once the specification is final</span></td></tr>
+    <tr><th>Operation</th><td>Web browser (PC · tablet · phone)</td></tr>
+    <tr><th>UI language</th><td>English</td></tr>
+    <tr><th>Enclosure</th><td><span class="tbd">Provided separately once the specification is final</span></td></tr>
+    <tr><th>Position accuracy · docking repeatability · update rate</th><td><span class="tbd">Provided separately once the specification is final</span></td></tr>
+    <tr><th>Weight · power supply · operating temperature</th><td><span class="tbd">Provided separately once the specification is final</span></td></tr>
+    <tr><th>Certification</th><td>None held at present. ISO 3691-4, KC, CE: certification planned for 2027</td></tr>
+  </table>
+
+  <h2 class="sec">Interfaces</h2>
+  <table class="spec">
+    <tr><th>LiDAR</th><td>Two channels (L1 · L2)</td></tr>
+    <tr><th>Control</th><td>PLC · fieldbus · digital I/O</td></tr>
+    <tr><th>Motor drives</th><td>Confirmed for your robot. Ask us with the drive model.</td></tr>
+    <tr><th>Web</th><td>Web page and HTTP API (JSON) over the robot’s network</td></tr>
+    <tr><th>Map files</th><td>Point cloud <span class="mono">.pcd</span> upload and download. 3D map import: <span class="mono">.pcd</span> · <span class="mono">.ply</span></td></tr>
+    <tr><th>Fleet</th><td><a href="/projects/fleetos/en/latest/" style="color:inherit">Fleet OS</a></td></tr>
+  </table>
+
+  <h2 class="sec">Good to know</h2>
+  <ul class="plain">
+      <li>Obstacle avoidance and the on-screen E-Stop are software functions, not certified safety functions. The robot needs its own emergency stop and safety equipment, and a risk assessment for your site.</li>
+      <li>Docking and Rotate-Go-Rotate modes do not plan a way around obstacles. Keep those paths clear.</li>
+      <li>LiDAR may not see glass or very low objects. Check such spots before you run a route.</li>
+      <li>The web UI has no login. Use it only on a trusted network.</li>
+  </ul>
+
+  <div class="grow"></div>
+  <div class="contact">
+    <div><b>Contact</b> RovifyLab</div>
+    <div>support@rovifylab.com</div>
+  </div>
+  <div class="foot"><span>Specifications in this document may change without notice.</span><span>AgentDrive · 2 / 2</span></div>
+</div>
+</body>
+</html>

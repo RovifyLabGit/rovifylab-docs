@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fleet OS · Datasheet</title>
+<link rel="stylesheet" href="../_shared/doc.css">
+<link rel="stylesheet" href="../_shared/datasheet.css">
+</head>
+<body>
+
+<!-- page 1 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Datasheet</b><br>Fleet OS · December 2026</div>
+  </div>
+
+  <div class="kicker" style="margin-top:7mm">FLEET MANAGEMENT SOFTWARE</div>
+  <div class="cover-title" style="margin-top:1mm">
+    <h1 style="font-size:30pt">Fleet OS</h1>
+    <p style="font-size:13pt;font-weight:500">Run your robots from one screen.</p>
+    <p>Fleet OS is the console for a site with several robots. See where each robot is, describe a job in plain words, send it to the robots you choose and watch it run. It is installed on your site, and operators use it in a web browser.</p>
+  </div>
+
+  <div class="flow">
+    <div><b>1</b><h3>Prepare</h3><p>Register the robots and publish the site map with its zones.</p></div>
+    <div><b>2</b><h3>Describe</h3><p>Type the job. AI proposes the steps and you approve them.</p></div>
+    <div><b>3</b><h3>Run</h3><p>Send the job to the robots you choose and watch them on the 3D map.</p></div>
+  </div>
+
+  <figure class="shot" style="width:84%;margin-left:auto;margin-right:auto">
+      <img src="../_assets/ui/en/09-fleet-view.jpg" alt="Fleet View screen">
+      <figcaption>Fleet View: robots, zones and live status on the site map. (Demo data)</figcaption>
+    </figure>
+
+  <h2 class="sec">Key features</h2>
+  <div class="features">
+    <div><h3>One live map</h3><p>Position, battery, speed and current task of every connected robot on a 3D site map.</p></div>
+    <div><h3>Jobs in plain words</h3><p>Describe a job and review the proposed steps. No code to write.</p></div>
+    <div><h3>Maps and zones</h3><p>Upload a map, draw zones, place stops and publish it for the operators.</p></div>
+    <div><h3>Run control</h3><p>Pause, resume or stop a running workflow from the browser.</p></div>
+    <div><h3>Remote stop</h3><p>Stop one robot, a selection or the whole fleet, and see which robots confirmed.</p></div>
+    <div><h3>Records</h3><p>Distance, battery, faults and missions for the last 7 days, plus a searchable event log.</p></div>
+  </div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Fleet OS · 1 / 2</span></div>
+</div>
+
+<!-- page 2 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Fleet OS</b><br>Datasheet</div>
+  </div>
+
+  <h2 class="sec" style="margin-top:5mm">Components</h2>
+  <div class="two" style="grid-template-columns:72mm 1fr">
+    <figure class="shot">
+      <img src="../_assets/ui/en/06-workflow-create.jpg" alt="Create Workflow with AI screen">
+      <figcaption>Creating a workflow: the job on the left, the proposed steps on the right. (Demo data)</figcaption>
+    </figure>
+    <div class="outputs">
+      <table>
+        <tr><th>NodeBuilder</th><td>Builds the actions that workflows use. Describe the action, attach a document if you have one, and review the result. Screen: <span class="ui">Nodes</span></td></tr>
+        <tr><th>FlowBuilder</th><td>Turns a job description into a step-by-step workflow with versions and run history. Screen: <span class="ui">Workflows</span></td></tr>
+        <tr><th>AgentFMS</th><td>Runs the workflows and shows the fleet live. Screens: <span class="ui">Fleet View</span>, <span class="ui">Robots</span>, <span class="ui">Dashboard</span></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h2 class="sec">Specifications</h2>
+  <table class="spec">
+    <tr><th>Installation</th><td>On your site (on-premise)</td></tr>
+    <tr><th>Operation</th><td>Web browser, no app to install</td></tr>
+    <tr><th>UI languages</th><td>English · Korean (some screens are in English only)</td></tr>
+    <tr><th>Controls</th><td>Robots running AgentDrive</td></tr>
+    <tr><th>Robot registry</th><td>AMR · forklift · cart · robot arm · mobile manipulator · quadruped · drone</td></tr>
+    <tr><th>Map input</th><td>RoviMapper 3D scan or an existing site map (<span class="mono">.pcd</span> · <span class="mono">.ply</span> · <span class="mono">.zip</span>)</td></tr>
+    <tr><th>Server software</th><td>Ubuntu LTS (version confirmed at installation) · Docker 24+ · Docker Compose v2.20+</td></tr>
+    <tr><th>Server hardware</th><td><span class="tbd">Provided separately once the specification is final</span></td></tr>
+    <tr><th>Accounts</th><td>Roles · optional two-factor (TOTP) · lockout after 5 failed sign-ins (default) · audit log</td></tr>
+  </table>
+
+  <h2 class="sec">Integrations</h2>
+  <table class="spec">
+    <tr><th>MQTT</th><td>Link between Fleet OS and the robots</td></tr>
+    <tr><th>REST API</th><td>OpenAPI reference in English and Korean</td></tr>
+    <tr><th>OPC-UA · Modbus</th><td><span class="tbd">Provided separately once the specification is final</span></td></tr>
+  </table>
+
+  <h2 class="sec">Good to know</h2>
+  <ul class="plain">
+        <li>Creating nodes and workflows with AI needs an internet connection and an external AI service. Robots do not use AI to drive.</li>
+        <li>You choose which robots run a workflow. Avoiding obstacles is done by each robot, not by Fleet OS.</li>
+        <li>Remote stop is a software stop over the network. It does not replace the emergency stop button on the robot.</li>
+  </ul>
+
+  <div class="grow"></div>
+  <div class="contact">
+    <div><b>Contact</b> RovifyLab</div>
+    <div>support@rovifylab.com</div>
+  </div>
+  <div class="foot"><span>Specifications in this document may change without notice.</span><span>Fleet OS · 2 / 2</span></div>
+</div>
+</body>
+</html>

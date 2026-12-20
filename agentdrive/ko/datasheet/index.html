@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentDrive · 제품 소개서</title>
+<link rel="stylesheet" href="../_shared/doc.css">
+<link rel="stylesheet" href="../_shared/datasheet.css">
+</head>
+<body>
+
+<!-- page 1 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>제품 소개서</b><br>AgentDrive · 2026년 12월</div>
+  </div>
+
+  <div class="hero" style="grid-template-columns:1fr 58mm">
+    <div class="hero-text">
+      <div class="kicker">ROBOT CONTROLLER</div>
+      <h1>AgentDrive</h1>
+      <p class="tagline">장비를 스스로 달리는 로봇으로 바꿉니다.</p>
+      <p class="intro">AgentDrive는 로봇에 들어가는 컨트롤러입니다. 현장 지도를 만들고, 지도에서 자기 위치를 찾아, 저장한 장소 사이를 주행합니다. 바닥 테이프나 마커가 필요 없습니다. 별도 앱 설치 없이 웹 브라우저로 조작합니다.</p>
+    </div>
+    <div class="hero-img"><img src="../_assets/agentdrive-max.webp" alt="AgentDrive 컨트롤러" style="width:58mm;height:auto"><div class="note">AgentDrive Max</div></div>
+  </div>
+
+  <div class="flow">
+    <div><b>1</b><h3>지도</h3><p>로봇으로 현장을 한 번 돌며 지도를 만듭니다.</p></div>
+    <div><b>2</b><h3>장소 저장</h3><p>정차할 곳과 도킹할 곳을 지도에 표시합니다.</p></div>
+    <div><b>3</b><h3>주행</h3><p>장소를 고르면 로봇이 경로를 계획해 이동합니다.</p></div>
+  </div>
+
+  <figure class="shot" style="width:84%;margin-left:auto;margin-right:auto">
+    <img src="../_assets/route-map.webp" alt="지도 위의 경로">
+    <figcaption>지도 화면: 저장한 장소 여섯 곳을 지나는 경로와 로봇(파란 화살표). (데모 데이터)</figcaption>
+  </figure>
+
+  <h2 class="sec">주요 기능</h2>
+  <div class="features">
+    <div><h3>주행하며 지도 작성</h3><p>로봇을 운전하는 동안 지도가 화면에 만들어지고, 중지하면 저장됩니다.</p></div>
+    <div><h3>스스로 위치 파악</h3><p>LiDAR에 보이는 모습을 저장한 지도와 맞춥니다. 시작할 때 지도 전체에서 위치를 찾을 수 있습니다.</p></div>
+    <div><h3>장애물을 피해 주행</h3><p>‘avoid obstacles’로 표시된 모드에서는 LiDAR에 보이는 장애물을 돌아가는 경로를 계획하거나 기다립니다.</p></div>
+    <div><h3>도킹</h3><p>저장한 도킹 장소에 방향을 맞춘 뒤 전진 또는 후진으로 천천히 들어갑니다.</p></div>
+    <div><h3>장소와 경로 저장</h3><p>한 곳으로 보내거나 여러 곳을 순서대로 들르게 합니다. 정차 시간도 정할 수 있습니다.</p></div>
+    <div><h3>브라우저로 조작</h3><p>지도, 위치, 배터리, 수동 운전, 설정을 웹 페이지 하나에서 다룹니다.</p></div>
+  </div>
+
+  <div class="grow"></div>
+  <div class="foot"><span>로비파이랩 (RovifyLab) · rovifylab.com</span><span>AgentDrive · 1 / 2</span></div>
+</div>
+
+<!-- page 2 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>AgentDrive</b><br>제품 소개서</div>
+  </div>
+
+  <h2 class="sec" style="margin-top:6mm">제품 사양</h2>
+  <table class="spec">
+    <tr><th>기능</th><td>지도 작성 · 위치 추정 · 경로 계획 · 장애물 회피 · 도킹</td></tr>
+    <tr><th>공급 방식</th><td>컨트롤러 본체, 또는 고객 컴퓨터용 소프트웨어 라이선스</td></tr>
+    <tr><th>센서</th><td>2D / 3D LiDAR · 카메라 · IMU · 휠 오도메트리. 로봇에 맞춰 구성합니다.</td></tr>
+    <tr><th>바닥 테이프 · 마커</th><td>필요 없음</td></tr>
+    <tr><th>구동 방식</th><td>차동 구동. 그 외 방식: <span class="tbd">사양 확정 후 별도 제공</span></td></tr>
+    <tr><th>조작</th><td>웹 브라우저 (PC · 태블릿 · 스마트폰)</td></tr>
+    <tr><th>화면 언어</th><td>영어</td></tr>
+    <tr><th>외형 크기</th><td><span class="tbd">사양 확정 후 별도 제공</span></td></tr>
+    <tr><th>위치 정확도 · 도킹 반복 정밀도 · 갱신 주기</th><td><span class="tbd">사양 확정 후 별도 제공</span></td></tr>
+    <tr><th>무게 · 전원 · 동작 온도</th><td><span class="tbd">사양 확정 후 별도 제공</span></td></tr>
+    <tr><th>인증</th><td>현재 취득한 인증 없음. ISO 3691-4, KC, CE: 2027년 취득 예정</td></tr>
+  </table>
+
+  <h2 class="sec">인터페이스</h2>
+  <table class="spec">
+    <tr><th>LiDAR</th><td>2채널 (L1 · L2)</td></tr>
+    <tr><th>제어</th><td>PLC · 필드버스 · 디지털 I/O</td></tr>
+    <tr><th>모터 드라이브</th><td>로봇별로 확인해 드립니다. 드라이브 모델명과 함께 문의하십시오.</td></tr>
+    <tr><th>웹</th><td>로봇 네트워크를 통한 웹 페이지와 HTTP API (JSON)</td></tr>
+    <tr><th>지도 파일</th><td>포인트 클라우드 <span class="mono">.pcd</span> 올리기 · 내려받기. 3D 지도 가져오기: <span class="mono">.pcd</span> · <span class="mono">.ply</span></td></tr>
+    <tr><th>관제</th><td><a href="/projects/fleetos/ko/latest/" style="color:inherit">Fleet OS</a></td></tr>
+  </table>
+
+  <h2 class="sec">알아 두실 점</h2>
+  <ul class="plain">
+      <li>장애물 회피와 화면의 E-Stop은 소프트웨어 기능이며, 인증된 안전 기능이 아닙니다. 로봇 자체의 비상 정지와 안전 장치, 현장 위험성 평가가 필요합니다.</li>
+      <li>Docking 모드와 Rotate-Go-Rotate 모드는 장애물을 돌아가는 경로를 계획하지 않습니다. 해당 경로를 비워 두십시오.</li>
+      <li>LiDAR는 유리나 아주 낮은 물체를 보지 못할 수 있습니다. 경로를 운행하기 전에 확인하십시오.</li>
+      <li>웹 화면에는 로그인이 없습니다. 신뢰할 수 있는 네트워크에서만 사용하십시오.</li>
+  </ul>
+
+  <div class="grow"></div>
+  <div class="contact">
+    <div><b>문의</b> 로비파이랩 (RovifyLab)</div>
+    <div>support@rovifylab.com</div>
+  </div>
+  <div class="foot"><span>본 자료의 사양은 사전 고지 없이 변경될 수 있습니다.</span><span>AgentDrive · 2 / 2</span></div>
+</div>
+</body>
+</html>

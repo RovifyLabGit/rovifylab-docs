@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultra Low AMR · Datasheet</title>
+<link rel="stylesheet" href="../_shared/doc.css">
+<link rel="stylesheet" href="../_shared/datasheet.css">
+</head>
+<body>
+
+<!-- page 1 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Datasheet</b><br>Ultra Low AMR · December 2026</div>
+  </div>
+
+  <div class="hero" style="grid-template-columns:1fr 66mm">
+    <div class="hero-text">
+      <div class="kicker">CART-LIFTING ROBOT</div>
+      <h1>Ultra Low AMR</h1>
+      <p class="tagline">150 mm deck height. Slides under carts, lifts them and moves them.</p>
+      <p class="intro">Ultra Low AMR (also called ULAMR or UL AMR) is a low, flat transport robot for heavy loads. Its deck is 150 mm off the floor and it carries up to 600 kg.</p>
+    </div>
+    <div class="hero-img"><img src="../_assets/robot-ultra-low.webp" alt="Ultra Low AMR, front corner view" style="width:100%;height:auto"></div>
+  </div>
+
+  <h2 class="sec">How it is used</h2>
+  <div class="flow" style="margin-top:1mm">
+    <div><b>1</b><h3>Enter</h3><p>The robot drives in under the cart.</p></div>
+    <div><b>2</b><h3>Lift</h3><p>The deck rises and lifts the cart. Lift stroke is 100 mm.</p></div>
+    <div><b>3</b><h3>Move</h3><p>The robot carries the cart to where it is needed.</p></div>
+  </div>
+
+  <figure class="shot" style="width:94%;margin-left:auto;margin-right:auto">
+    <img src="../_assets/robot-ultra-low-side.webp" alt="Side view of Ultra Low AMR" style="border:0">
+    <figcaption>Side view (illustration). The deck sits 150 mm off the floor.</figcaption>
+  </figure>
+
+  <h2 class="sec">Key features</h2>
+  <div class="features">
+    <div><h3>Low deck</h3><p>A 150 mm deck height lets the robot go under low carts.</p></div>
+    <div><h3>Heavy loads</h3><p>Carries up to 600 kg.</p></div>
+    <div><h3>Built-in lift</h3><p>Lifts the cart itself, with a 100 mm stroke.</p></div>
+    <div><h3>AgentDrive on board</h3><p>Mapping, route planning and obstacle avoidance in one system.</p></div>
+    <div><h3>Works with Fleet OS</h3><p>Watch the robots and send them jobs from one screen.</p></div>
+    <div><h3>Automatic charging</h3><p>Docks with its charger by itself.</p></div>
+  </div>
+
+  <div class="grow"></div>
+  <p class="note" style="margin-bottom:2mm">Specifications are at development stage and may change.</p>
+  <div class="foot"><span>RovifyLab · rovifylab.com</span><span>Ultra Low AMR · 1 / 2</span></div>
+</div>
+
+<!-- page 2 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Ultra Low AMR</b><br>Datasheet</div>
+  </div>
+
+  <h2 class="sec" style="margin-top:6mm">Specifications</h2>
+  <table class="spec" style="line-height:1.5">
+    <tr><th>Model</th><td>Ultra Low AMR (ULAMR, UL AMR)</td></tr>
+    <tr><th>Payload</th><td>Up to 600 kg</td></tr>
+    <tr><th>Load deck (L × W × height from floor)</th><td><b>1,000 × 700 × 150 mm</b></td></tr>
+    <tr><th>Overall size (L × W × H)</th><td>1,300 × 700 × 280 mm</td></tr>
+    <tr><th>Lift stroke</th><td>100 mm</td></tr>
+    <tr><th>Max. speed</th><td>2.0 m/s empty · 1.0 m/s loaded</td></tr>
+    <tr><th>Docking repeatability</th><td>±5 mm (design target, not yet measured)</td></tr>
+    <tr><th>Navigation</th><td>AgentDrive · 2D or 3D LiDAR, selectable</td></tr>
+    <tr><th>Fleet management</th><td>Fleet OS</td></tr>
+    <tr><th>Charging</th><td>Automatic charge docking</td></tr>
+    <tr><th>Weight · battery · drive power</th><td><span class="tbd">Provided separately once the specification is final</span></td></tr>
+  </table>
+
+  <h2 class="sec">Safety equipment</h2>
+  <table class="spec" style="line-height:1.5">
+    <tr><th>Emergency stop</th><td>Two, front and rear</td></tr>
+    <tr><th>Bumper</th><td>Standard</td></tr>
+    <tr><th>Safety PLC</th><td>Optional</td></tr>
+    <tr><th>Safety scanners</th><td>Front and rear, 360°. Detection range: <span class="tbd">Provided separately once the specification is final</span></td></tr>
+  </table>
+
+  <div class="two" style="margin-top:6mm">
+    <div>
+      <h2 class="sec" style="margin-top:0">Before you install</h2>
+      <ul class="plain">
+        <li>Check the space under your carts against the deck height (150 mm), the overall height (280 mm) and the robot width (700 mm). Required clearance: <span class="tbd">Provided separately once the specification is final</span></li>
+        <li>Check the floor load limit for the robot, the cart and its load together.</li>
+        <li>Carry out a risk assessment of the site before the robot is used. Safety equipment on the robot does not replace it.</li>
+        <li>Follow the safety rules of your site and the regulations of your country.</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="sec" style="margin-top:0">Good to know</h2>
+      <ul class="plain">
+        <li>Instructions for power-on, charging and emergency stop reset are supplied with the product.</li>
+        <li>To drive the robot with AgentDrive, see the <a class="accent" href="/projects/agentdrive/en/latest/quickstart/">AgentDrive quick start guide</a>.</li>
+        <li>ISO 3691-4, KC, CE: certification planned for 2027.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grow"></div>
+  <div class="contact">
+    <div><b>Contact</b> RovifyLab</div>
+    <div>support@rovifylab.com</div>
+  </div>
+  <div class="foot"><span>Specifications are at development stage and may change.</span><span>Ultra Low AMR · 2 / 2</span></div>
+</div>
+</body>
+</html>

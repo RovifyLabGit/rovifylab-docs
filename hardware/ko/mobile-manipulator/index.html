@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile Manipulator · 제품 소개서</title>
+<link rel="stylesheet" href="../_shared/doc.css">
+<link rel="stylesheet" href="../_shared/datasheet.css">
+</head>
+<body>
+
+<!-- page 1 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>제품 소개서</b><br>Mobile Manipulator · 2026년 12월</div>
+  </div>
+
+  <div class="hero" style="grid-template-columns:1fr 48mm">
+    <div class="hero-text">
+      <div class="kicker">ROBOT ARM ON WHEELS · 개발 중</div>
+      <h1 style="font-size:26pt">Mobile Manipulator</h1>
+      <p class="tagline">작업 위치까지 이동하고 로봇팔 작업까지 한 번에 처리합니다.</p>
+      <p class="intro">Mobile Manipulator는 주행 베이스에 6축 로봇팔을 얹은 로봇입니다. 한 대로 작업 위치 사이를 이동하고 물건을 다루도록 설계하고 있습니다. <b>현재 개발 중인 제품입니다.</b></p>
+    </div>
+    <div class="hero-img"><img src="../_assets/robot-mm-side.webp" alt="Mobile Manipulator 옆모습" style="height:58mm"></div>
+  </div>
+
+  <h2 class="sec">사용 방식</h2>
+  <div class="flow" style="margin-top:1mm">
+    <div><b>1</b><h3>이동</h3><p>베이스가 작업 위치까지 주행합니다.</p></div>
+    <div><b>2</b><h3>작업</h3><p>그 자리에서 로봇팔이 작업합니다.</p></div>
+    <div><b>3</b><h3>다음 위치로</h3><p>로봇이 다음 작업 위치로 이동합니다.</p></div>
+  </div>
+
+  <figure class="shot" style="width:62%;margin-left:auto;margin-right:auto">
+    <img src="../_assets/robot-mm.webp" alt="Mobile Manipulator를 앞쪽 모서리에서 본 모습" style="border:0">
+    <figcaption>이 페이지의 제품 이미지는 이해를 돕기 위한 것이며 최종 제품과 다를 수 있습니다.</figcaption>
+  </figure>
+
+  <h2 class="sec">주요 기능</h2>
+  <div class="features">
+    <div><h3>이송과 로봇팔 작업</h3><p>한 대가 두 가지를 모두 하도록 설계하고 있습니다.</p></div>
+    <div><h3>통합 동작 계획</h3><p>주행부와 로봇팔의 동작을 한 번에 계획하도록 설계하고 있습니다.</p></div>
+    <div><h3>공정에 맞는 도구</h3><p>로봇팔 끝에 다는 도구는 공정에 맞춰 선택합니다.</p></div>
+  </div>
+
+  <div class="grow"></div>
+  <p class="note" style="margin-bottom:2mm">사양은 개발 단계 기준이며 변경될 수 있습니다.</p>
+  <div class="foot"><span>로비파이랩 (RovifyLab) · rovifylab.com</span><span>Mobile Manipulator · 1 / 2</span></div>
+</div>
+
+<!-- page 2 -->
+<div class="page">
+  <div class="top">
+    <img src="../_shared/img/rovifylab-logo.png" alt="RovifyLab">
+    <div class="ref"><b>Mobile Manipulator</b><br>제품 소개서</div>
+  </div>
+
+  <h2 class="sec" style="margin-top:6mm">제품 사양</h2>
+  <table class="spec" style="line-height:1.5">
+    <tr><th>모델</th><td>Mobile Manipulator (개발 중)</td></tr>
+    <tr><th>베이스 크기</th><td>800 × 600 mm</td></tr>
+    <tr><th>로봇팔</th><td>6축</td></tr>
+    <tr><th>로봇팔 작업 반경</th><td>922 mm</td></tr>
+    <tr><th>로봇팔 가반하중</th><td>5 kg (로봇팔 제조사 기준)</td></tr>
+    <tr><th>도구</th><td>공정별 선택</td></tr>
+    <tr><th>높이 · 속도 · 베이스 가반하중</th><td><span class="tbd">사양 확정 후 별도 제공</span></td></tr>
+    <tr><th>내비게이션</th><td>AgentDrive</td></tr>
+    <tr><th>관제</th><td>Fleet OS</td></tr>
+    <tr><th>충전</th><td>자동 충전 도킹</td></tr>
+    <tr><th>무게 · 배터리 · 구동 출력</th><td><span class="tbd">사양 확정 후 별도 제공</span></td></tr>
+  </table>
+
+  <h2 class="sec">안전 장치 (예정)</h2>
+  <table class="spec" style="line-height:1.5">
+    <tr><th>비상 정지</th><td>전방 · 후방 2개소</td></tr>
+    <tr><th>범퍼</th><td>기본 탑재</td></tr>
+    <tr><th>안전 PLC</th><td>선택 사양</td></tr>
+    <tr><th>안전 스캐너</th><td>전방 · 후방 360°. 감지 거리: <span class="tbd">사양 확정 후 별도 제공</span></td></tr>
+  </table>
+
+  <div class="two" style="margin-top:6mm">
+    <div>
+      <h2 class="sec" style="margin-top:0">설치 전 확인 사항</h2>
+      <ul class="plain">
+        <li>다룰 물건, 무게, 로봇팔 작업 범위를 알려 주십시오. 이를 바탕으로 도구를 선택합니다.</li>
+        <li>작업 위치 주변 공간을 계획할 때 로봇팔 작업 반경(922 mm)을 포함하십시오.</li>
+        <li>로봇을 사용하기 전에 현장 위험성 평가를 실시하십시오. 로봇의 안전 장치가 위험성 평가를 대신하지는 않습니다.</li>
+        <li>현장 안전 수칙과 해당 국가의 법규를 따르십시오.</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="sec" style="margin-top:0">알아 두실 점</h2>
+      <ul class="plain">
+        <li>전원 켜기, 충전, 비상 정지 해제 방법은 제품과 함께 제공되는 안내서를 따르십시오.</li>
+        <li>AgentDrive로 로봇을 주행하는 방법은 <a class="accent" href="/projects/agentdrive/ko/latest/quickstart/">AgentDrive 빠른 시작 가이드</a>에서 확인하십시오.</li>
+        <li>ISO 3691-4, KC, CE: 2027년 취득 예정.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grow"></div>
+  <div class="contact">
+    <div><b>문의</b> 로비파이랩 (RovifyLab)</div>
+    <div>support@rovifylab.com</div>
+  </div>
+  <div class="foot"><span>사양은 개발 단계 기준이며 변경될 수 있습니다.</span><span>Mobile Manipulator · 2 / 2</span></div>
+</div>
+</body>
+</html>
